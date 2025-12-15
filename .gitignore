@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+
+# Data / DB
+*.db
+data/
+notebooks/
+
+# Plots & outputs
+*.png
+
+# OS
+.DS_Store
+Thumbs.db
